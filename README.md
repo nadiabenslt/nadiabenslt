@@ -6,9 +6,9 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Technicienne Spécialisée en Développement Digital — Web Full Stack *(en cours, 2026)*
+- 🎓 Technicienne Spécialisée en Développement Digital — Web Full Stack *(2024 — en cours)*
 - 💼 Stage @ Agence Urbaine de Laayoune — Système de gestion des interventions IT
-- 🌱 Actuellement en train d'approfondir **React Native** & **API REST**
+- 🌱 Actuellement en train d'approfondir **Laravel** & **API REST**
 - 🔍 À la recherche d'un **stage ou première expérience professionnelle**
 
 ---
@@ -23,7 +23,6 @@
 
 **Front-end**
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
