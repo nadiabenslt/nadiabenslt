@@ -1,19 +1,27 @@
 # Hi, I'm Nadia Bensaltana 👋
 
-**Full Stack Web Developer** · Boujdour, Maroc
+**Full Stack Web Developer** · **Étudiante en Cybersécurité & IA** · Boujdour, Maroc
 
 ---
 
 ### 🧑‍💻 About Me
 
-- 🎓 Technicienne Spécialisée en Développement Digital — Web Full Stack *(2024 — en cours)*
+- 🎓 Étudiante en Bachelor **Cybersécurité & IA** à l’EST Dakhla
+- 🎓 Technicienne Spécialisée en Développement Digital — Web Full Stack
 - 💼 Stage @ Agence Urbaine de Laayoune — Système de gestion des interventions IT
-- 🌱 Actuellement en train d'approfondir **Laravel** & **API REST**
+- 🌱 Actuellement en train d'approfondir **la cybersécurité**, **le Machine Learning**, **Laravel** & **API REST**
 - 🔍 À la recherche d'un **stage ou première expérience professionnelle**
 
 ---
 
 ### 🛠️ Tech Stack
+
+**Cybersécurité, IA & Data**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Cybersécurité](https://img.shields.io/badge/Cybersécurité-0A0A0A?style=flat)
+![Réseaux](https://img.shields.io/badge/Réseaux-005571?style=flat)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat)
+![Big Data](https://img.shields.io/badge/Big_Data-E25A1C?style=flat)
 
 **Back-end**
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
