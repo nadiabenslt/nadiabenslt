@@ -9,9 +9,9 @@
 - 🎓 Étudiante en Bachelor **Cybersécurité & IA** à l’EST Dakhla
 - 🎓 Technicienne Spécialisée en Développement Digital — Web Full Stack
 - 💼 Stage @ Agence Urbaine de Laayoune — Système de gestion des interventions IT
-- 🌱 Actuellement en train d'approfondir **la cybersécurité**, **le Machine Learning**, **Laravel** & **API REST**
-- 🔍 À la recherche d'un **stage ou première expérience professionnelle**
-
+- 🌱 Actuellement en train d’approfondir **la cybersécurité** et **le Machine Learning**
+- 🔍 À la recherche d’un **stage PFE**
+ 
 ---
 
 ### 🛠️ Tech Stack
